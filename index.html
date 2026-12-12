@@ -82,12 +82,14 @@
   <header class="no-print sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm relative">
     <div class="max-w-6xl mx-auto px-3 sm:px-6 py-2.5 flex items-center justify-between gap-3">
       <div class="flex items-center gap-3 min-w-0">
-        <img
-          src="https://colegioseveroochoa.es/wp-content/uploads/2023/02/Colegio-Severo-Ochoa-Logo-e1676535725130.png"
-          alt="Colegio Severo Ochoa Logo"
-          class="h-10 sm:h-12 w-auto object-contain rounded-lg shrink-0"
-          onerror="this.onerror=null;this.src='https://placehold.co/180x56/991b1b/ffffff?text=Severo+Ochoa';"
-        />
+        <div class="px-2.5 py-1.5 rounded-xl bg-red-900 text-white border border-red-950 shadow-sm shrink-0 flex items-center gap-2">
+          <svg class="w-5 h-5 text-amber-300 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2L3 7v2h18V7l-9-5zm-7 9v7h2v-7H5zm4 0v7h2v-7H9zm4 0v7h2v-7h-2zm4 0v7h2v-7h-2zM2 20v2h20v-2H2z"/>
+          </svg>
+          <span class="text-xs sm:text-sm font-extrabold tracking-tight leading-none">
+            Colegio Severo Ochoa
+          </span>
+        </div>
         <div class="min-w-0">
           <p class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-red-800 truncate">
             2º ESO English Breakout · North Pole Time Alert
@@ -187,7 +189,7 @@
               type="text"
               id="studentNameInput"
               required
-              placeholder="e.g. Ana Balibrea"
+              placeholder="e.g. Lucía Pérez"
               class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-red-700 focus:border-red-700"
             />
           </div>
@@ -201,7 +203,7 @@
               id="studentClassInput"
               required
               value="2º ESO"
-              placeholder="e.g. 2º ESO C"
+              placeholder="e.g. 2º ESO B"
               class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-red-700 focus:border-red-700"
             />
           </div>
@@ -266,13 +268,14 @@
       <div class="print-card bg-white/95 backdrop-blur rounded-3xl shadow-2xl border-4 border-amber-500 overflow-hidden">
         <div class="bg-gradient-to-r from-emerald-950 via-red-900 to-emerald-950 text-white px-6 sm:px-10 py-6 sm:py-8">
           <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
-            <div class="bg-white rounded-2xl p-2.5 shadow-md shrink-0">
-              <img
-                src="https://colegioseveroochoa.es/wp-content/uploads/2023/02/Colegio-Severo-Ochoa-Logo-e1676535725130.png"
-                alt="Colegio Severo Ochoa Logo"
-                class="h-14 sm:h-16 w-auto object-contain"
-                onerror="this.onerror=null;this.src='https://placehold.co/200x64/991b1b/ffffff?text=Severo+Ochoa';"
-              />
+            <div class="bg-white text-slate-900 rounded-2xl px-4 py-3 shadow-md shrink-0 flex items-center gap-2.5">
+              <svg class="w-7 h-7 text-red-800 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2L3 7v2h18V7l-9-5zm-7 9v7h2v-7H5zm4 0v7h2v-7H9zm4 0v7h2v-7h-2zm4 0v7h2v-7h-2zM2 20v2h20v-2H2z"/>
+              </svg>
+              <div class="text-left leading-tight">
+                <span class="block text-[10px] font-bold uppercase tracking-wider text-red-800">Centro Educativo</span>
+                <span class="text-sm sm:text-base font-black text-slate-900">Colegio Severo Ochoa</span>
+              </div>
             </div>
             <div class="text-center sm:text-right">
               <span class="inline-block px-3 py-1 rounded-full bg-amber-400/20 border border-amber-300/40 text-amber-200 text-xs font-extrabold uppercase tracking-wider">
@@ -1004,18 +1007,18 @@
     }
 
     /**
-     * CHALLENGE 4: THE 10-SENTENCE MASTER BUILDER (CLEAR, UNAMBIGUOUS SENTENCES)
+     * CHALLENGE 4: THE 10-SENTENCE MASTER BUILDER (SIMPLIFIED & UNAMBIGUOUS)
      */
     const sentencePrompts = [
       { id: 1, hint: "Sentence 1 (Present Continuous + Town & Transport):", text: "Look! Santa is driving his new electric sleigh in the town square right now." },
       { id: 2, hint: "Sentence 2 (Used to + School Items):", text: "In 1926 Clara used to write Christmas letters with a fountain pen at school." },
       { id: 3, hint: "Sentence 3 (There were + Past Simple):", text: "Yesterday there were many excited tourists outside the famous toy museum." },
-      { id: 4, hint: "Sentence 4 (Past Simple + Jobs & Town):", text: "Last night the friendly firefighter rescued a cat near the underground station." },
+      { id: 4, hint: "Sentence 4 (Past Simple + Jobs & Town):", text: "Last night the friendly firefighter rescued a cat near the station." },
       { id: 5, hint: "Sentence 5 (Present Simple + Frequency Adverb):", text: "The hardworking librarian always opens the village library before nine o'clock." },
       { id: 6, hint: "Sentence 6 (Negative Used to + Transport):", text: "One hundred years ago families didn't use to travel by helicopter or plane." },
       { id: 7, hint: "Sentence 7 (Past Simple Irregular + School Items):", text: "Two days ago my brother bought a scientific calculator and coloured pencils." },
-      { id: 8, hint: "Sentence 8 (There wasn't + Town):", text: "In 1926 there wasn't a big department store next to the old stone bridge." },
-      { id: 9, hint: "Sentence 9 (Present Continuous Question):", text: "Why is that mechanic repairing the delivery lorry in the car park today?" },
+      { id: 8, hint: "Sentence 8 (There wasn't + Town):", text: "In 1926 there wasn't a big department store next to the stone bridge." },
+      { id: 9, hint: "Sentence 9 (Present Continuous Question):", text: "Why is the mechanic repairing the delivery lorry in the car park today?" },
       { id: 10, hint: "Sentence 10 (Past Simple + Jobs & Family):", text: "Last winter my aunt worked as a tour guide at the Polar airport." }
     ];
 
