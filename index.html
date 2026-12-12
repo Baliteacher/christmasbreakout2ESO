@@ -82,31 +82,13 @@
   <header class="no-print sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm relative">
     <div class="max-w-6xl mx-auto px-3 sm:px-6 py-2.5 flex items-center justify-between gap-3">
       <div class="flex items-center gap-3 min-w-0">
-        <!-- Severo Ochoa emblem embedded as SVG -->
-        <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-white border border-slate-200 shadow-sm flex items-center justify-center shrink-0 p-0.5" title="Colegio Severo Ochoa">
-          <svg viewBox="0 0 400 400" class="w-full h-full" role="img" aria-label="Logo Colegio Severo Ochoa">
-            <defs>
-              <path id="severoArcHeader" d="M 132 105 A 138 138 0 0 1 322 252" fill="none" />
-            </defs>
-            <g fill="none" stroke="#08367a" stroke-linecap="round" stroke-linejoin="round">
-              <!-- Outer circle arc -->
-              <path d="M 122 108 A 145 145 0 1 0 338 258" stroke-width="14" />
-              <!-- Globe / wave lines -->
-              <path d="M 65 245 Q 195 275 335 190" stroke-width="10" />
-              <path d="M 92 295 Q 205 315 322 238" stroke-width="10" />
-              <path d="M 118 98 Q 168 215 245 342" stroke-width="8" />
-              <path d="M 155 135 Q 112 225 138 326" stroke-width="7" />
-              <line x1="68" y1="192" x2="128" y2="178" stroke-width="7" />
-              <!-- Central floral / flame emblem -->
-              <path d="M 196 184 C 172 152, 168 112, 186 76 C 206 102, 214 140, 206 182 Z" stroke-width="8" />
-              <path d="M 186 190 C 154 176, 132 152, 126 122 C 155 128, 178 152, 192 184 Z" stroke-width="8" />
-              <path d="M 212 188 C 228 155, 254 134, 286 128 C 276 158, 250 180, 218 192 Z" stroke-width="8" />
-              <path d="M 220 198 C 254 188, 288 192, 316 208 C 288 224, 254 222, 222 206 Z" stroke-width="8" />
-            </g>
-            <text fill="#08367a" font-size="38" font-weight="700" font-family="Inter, Arial, sans-serif" letter-spacing="4">
-              <textPath href="#severoArcHeader" startOffset="6%">Severo Ochoa</textPath>
-            </text>
+        <div class="px-2.5 py-1.5 rounded-xl bg-red-900 text-white border border-red-950 shadow-sm shrink-0 flex items-center gap-2">
+          <svg class="w-5 h-5 text-amber-300 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2L3 7v2h18V7l-9-5zm-7 9v7h2v-7H5zm4 0v7h2v-7H9zm4 0v7h2v-7h-2zm4 0v7h2v-7h-2zM2 20v2h20v-2H2z"/>
           </svg>
+          <span class="text-xs sm:text-sm font-extrabold tracking-tight leading-none">
+            Colegio Severo Ochoa
+          </span>
         </div>
         <div class="min-w-0">
           <p class="text-[11px] sm:text-xs font-bold uppercase tracking-wider text-red-800 truncate">
@@ -286,26 +268,9 @@
       <div class="print-card bg-white/95 backdrop-blur rounded-3xl shadow-2xl border-4 border-amber-500 overflow-hidden">
         <div class="bg-gradient-to-r from-emerald-950 via-red-900 to-emerald-950 text-white px-6 sm:px-10 py-6 sm:py-8">
           <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
-            <div class="bg-white text-slate-900 rounded-2xl px-3.5 py-2.5 shadow-md shrink-0 flex items-center gap-3">
-              <svg viewBox="0 0 400 400" class="w-12 h-12 sm:w-14 sm:h-14 shrink-0" role="img" aria-label="Logo Colegio Severo Ochoa">
-                <defs>
-                  <path id="severoArcDiploma" d="M 132 105 A 138 138 0 0 1 322 252" fill="none" />
-                </defs>
-                <g fill="none" stroke="#08367a" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M 122 108 A 145 145 0 1 0 338 258" stroke-width="14" />
-                  <path d="M 65 245 Q 195 275 335 190" stroke-width="10" />
-                  <path d="M 92 295 Q 205 315 322 238" stroke-width="10" />
-                  <path d="M 118 98 Q 168 215 245 342" stroke-width="8" />
-                  <path d="M 155 135 Q 112 225 138 326" stroke-width="7" />
-                  <line x1="68" y1="192" x2="128" y2="178" stroke-width="7" />
-                  <path d="M 196 184 C 172 152, 168 112, 186 76 C 206 102, 214 140, 206 182 Z" stroke-width="8" />
-                  <path d="M 186 190 C 154 176, 132 152, 126 122 C 155 128, 178 152, 192 184 Z" stroke-width="8" />
-                  <path d="M 212 188 C 228 155, 254 134, 286 128 C 276 158, 250 180, 218 192 Z" stroke-width="8" />
-                  <path d="M 220 198 C 254 188, 288 192, 316 208 C 288 224, 254 222, 222 206 Z" stroke-width="8" />
-                </g>
-                <text fill="#08367a" font-size="38" font-weight="700" font-family="Inter, Arial, sans-serif" letter-spacing="4">
-                  <textPath href="#severoArcDiploma" startOffset="6%">Severo Ochoa</textPath>
-                </text>
+            <div class="bg-white text-slate-900 rounded-2xl px-4 py-3 shadow-md shrink-0 flex items-center gap-2.5">
+              <svg class="w-7 h-7 text-red-800 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2L3 7v2h18V7l-9-5zm-7 9v7h2v-7H5zm4 0v7h2v-7H9zm4 0v7h2v-7h-2zm4 0v7h2v-7h-2zM2 20v2h20v-2H2z"/>
               </svg>
               <div class="text-left leading-tight">
                 <span class="block text-[10px] font-bold uppercase tracking-wider text-red-800">Centro Educativo</span>
@@ -1348,4 +1313,4 @@
   </script>
 </body>
 </html>
-```[cite: 1, 2]
+```[cite: 1]
